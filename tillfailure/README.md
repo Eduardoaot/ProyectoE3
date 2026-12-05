@@ -12,6 +12,18 @@ Website for TillfAIlure, a simulated fitness-tech startup created by Team 6 for 
 - MySQL 8 running locally
 - A browser with WebGL for the 3D suit
 
+## Windows: quick start
+
+Double-click these files in the project folder:
+
+| File | What it does |
+|---|---|
+| `instalar.bat` | Run once. Installs dependencies, creates `.env` (asks for your MySQL password), creates the database if it does not exist and creates the test accounts. Safe to run again: it never deletes data. |
+| `iniciar.bat` | Starts the app in a window called "TillfAIlure servidor" and opens http://localhost:5173 in your browser. |
+| `detener.bat` | Stops the app (closes the server window and frees ports 5173 and 4000). |
+
+Requirements: Node.js 18+ and MySQL 8 running as a Windows service. The manual steps below do the same thing on any system.
+
 ## Setup
 
 ### 1. Create the database
@@ -171,5 +183,6 @@ tillfailure/
 | `npm run dev` | API + website with reload |
 | `npm run build` | Typecheck and build the website into `client/dist` |
 | `npm run start` | API only |
+| `npm run setup` | Create `.env` and the database if missing (used by instalar.bat) |
 | `npm run seed` | Create or reset the test accounts |
 | `npm run hash -w server -- "Password1"` | Print a bcrypt hash for seeding users |
