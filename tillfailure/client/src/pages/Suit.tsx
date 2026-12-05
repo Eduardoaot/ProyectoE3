@@ -5,6 +5,7 @@ import { Link, useSearchParams } from 'react-router-dom';
 import { LazySuitCanvas, PauseButton } from '../components/suit/LazySuitCanvas';
 import { ModeSwitcher } from '../components/suit/ModeSwitcher';
 import { Hud } from '../components/suit/Hud';
+import { SuitPhotoMap } from '../components/suit/SuitPhotoMap';
 import type { SuitMode } from '../components/suit/telemetry';
 import { Reveal, Stagger, StaggerItem } from '../components/ui/Reveal';
 import { SectionHeading } from '../components/ui/SectionHeading';
@@ -65,6 +66,8 @@ export default function SuitPage() {
           </div>
         </div>
       </section>
+
+      <SuitPhotoMap />
 
       {/* Sensors */}
       <section className="container-x py-24" aria-labelledby="sensors-title">

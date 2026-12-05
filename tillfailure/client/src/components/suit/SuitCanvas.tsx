@@ -92,7 +92,8 @@ export default function SuitCanvas({
 
   return (
     <div
-      className={`relative ${className}`}
+      // `relative` would override an `absolute` passed in (Tailwind orders relative last) and collapse the canvas to 150px.
+      className={/\b(absolute|fixed)\b/.test(className) ? className : `relative ${className}`}
       role="img"
       aria-label={label ?? (subject === 'garment' ? '3D model of the TillfAIlure Smart Suit with its sensor pods' : '3D athlete wearing the TillfAIlure Smart Suit doing a back squat')}
     >
